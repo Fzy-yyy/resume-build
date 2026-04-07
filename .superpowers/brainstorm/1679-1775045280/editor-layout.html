@@ -1,0 +1,129 @@
+<h2>编辑器页面布局</h2>
+<p class="subtitle">核心页面 — 左侧编辑，右侧实时预览</p>
+
+<div class="options">
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>经典等分布局</h3>
+      <p>左右各占 50%，编辑区用手风琴折叠模块</p>
+      <div class="mockup" style="margin-top:12px;">
+        <div class="mockup-body" style="padding:0;font-size:11px;">
+          <!-- Toolbar -->
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:6px 12px;border-bottom:1px solid rgba(255,255,255,0.1);background:rgba(0,0,0,0.2);">
+            <div style="display:flex;align-items:center;gap:8px;">
+              <span style="font-weight:700;">📄</span>
+              <span style="opacity:0.7;font-size:10px;">我的简历</span>
+            </div>
+            <div style="display:flex;gap:8px;">
+              <span style="font-size:10px;padding:3px 8px;border-radius:4px;background:rgba(255,255,255,0.1);">切换模板</span>
+              <span style="font-size:10px;padding:3px 8px;border-radius:4px;background:#3b82f6;color:#fff;">导出 PDF</span>
+            </div>
+          </div>
+          <!-- Main -->
+          <div style="display:flex;height:220px;">
+            <!-- Left: Editor -->
+            <div style="flex:1;border-right:1px solid rgba(255,255,255,0.1);overflow-y:auto;padding:10px;">
+              <div style="font-size:10px;font-weight:600;margin-bottom:6px;">个人信息</div>
+              <div style="background:rgba(255,255,255,0.05);border-radius:4px;padding:8px;margin-bottom:6px;">
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px;">
+                  <input class="mock-input" placeholder="姓名" style="font-size:9px;padding:3px 6px;">
+                  <input class="mock-input" placeholder="手机号" style="font-size:9px;padding:3px 6px;">
+                  <input class="mock-input" placeholder="邮箱" style="font-size:9px;padding:3px 6px;">
+                  <input class="mock-input" placeholder="城市" style="font-size:9px;padding:3px 6px;">
+                </div>
+              </div>
+              <div style="font-size:10px;font-weight:600;margin-bottom:6px;display:flex;justify-content:space-between;">
+                <span>工作经历</span><span style="opacity:0.5;">▼</span>
+              </div>
+              <div style="background:rgba(255,255,255,0.05);border-radius:4px;padding:8px;margin-bottom:6px;">
+                <input class="mock-input" placeholder="公司名称" style="font-size:9px;padding:3px 6px;width:100%;margin-bottom:4px;">
+                <input class="mock-input" placeholder="职位" style="font-size:9px;padding:3px 6px;width:100%;">
+              </div>
+              <div style="font-size:10px;font-weight:600;opacity:0.5;padding:4px 0;display:flex;justify-content:space-between;">
+                <span>教育背景</span><span>▶</span>
+              </div>
+              <div style="font-size:10px;font-weight:600;opacity:0.5;padding:4px 0;display:flex;justify-content:space-between;">
+                <span>技能特长</span><span>▶</span>
+              </div>
+            </div>
+            <!-- Right: Preview -->
+            <div style="flex:1;background:rgba(0,0,0,0.15);padding:12px;display:flex;justify-content:center;">
+              <div style="background:#fff;color:#333;border-radius:2px;width:140px;padding:10px;font-size:8px;line-height:1.5;box-shadow:0 2px 8px rgba(0,0,0,0.3);">
+                <div style="font-weight:700;font-size:12px;color:#1a1a2e;">张三</div>
+                <div style="color:#666;font-size:7px;margin-bottom:6px;">前端工程师 | 138xxxx | email@test.com</div>
+                <div style="border-bottom:1px solid #e5e7eb;margin-bottom:4px;padding-bottom:2px;font-weight:600;font-size:8px;color:#1a1a2e;">工作经历</div>
+                <div style="font-weight:600;">ABC 科技有限公司</div>
+                <div style="color:#666;font-size:7px;">前端工程师 · 2022-至今</div>
+                <div style="color:#666;margin-top:2px;">负责公司核心产品...</div>
+                <div style="border-bottom:1px solid #e5e7eb;margin:6px 0 4px;padding-bottom:2px;font-weight:600;font-size:8px;color:#1a1a2e;">教育背景</div>
+                <div style="color:#666;">XX 大学 · 计算机科学</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>窄编辑宽预览</h3>
+      <p>左侧 40% 编辑区，右侧 60% 预览区突出简历效果</p>
+      <div class="mockup" style="margin-top:12px;">
+        <div class="mockup-body" style="padding:0;font-size:11px;">
+          <!-- Toolbar -->
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:6px 12px;border-bottom:1px solid rgba(255,255,255,0.1);background:rgba(0,0,0,0.2);">
+            <div style="display:flex;align-items:center;gap:8px;">
+              <span style="font-weight:700;">📄</span>
+              <span style="opacity:0.7;font-size:10px;">我的简历</span>
+            </div>
+            <div style="display:flex;gap:8px;">
+              <span style="font-size:10px;padding:3px 8px;border-radius:4px;background:rgba(255,255,255,0.1);">切换模板</span>
+              <span style="font-size:10px;padding:3px 8px;border-radius:4px;background:#3b82f6;color:#fff;">导出 PDF</span>
+            </div>
+          </div>
+          <!-- Main -->
+          <div style="display:flex;height:220px;">
+            <!-- Left: Narrow Editor -->
+            <div style="flex:0 0 38%;border-right:1px solid rgba(255,255,255,0.1);overflow-y:auto;padding:10px;">
+              <div style="font-size:10px;font-weight:600;margin-bottom:6px;">个人信息</div>
+              <div style="background:rgba(255,255,255,0.05);border-radius:4px;padding:6px;margin-bottom:6px;">
+                <input class="mock-input" placeholder="姓名" style="font-size:9px;padding:3px 6px;width:100%;margin-bottom:3px;">
+                <input class="mock-input" placeholder="手机号" style="font-size:9px;padding:3px 6px;width:100%;margin-bottom:3px;">
+                <input class="mock-input" placeholder="邮箱" style="font-size:9px;padding:3px 6px;width:100%;">
+              </div>
+              <div style="font-size:10px;font-weight:600;margin-bottom:6px;display:flex;justify-content:space-between;">
+                <span>工作经历</span><span style="opacity:0.5;">▼</span>
+              </div>
+              <div style="background:rgba(255,255,255,0.05);border-radius:4px;padding:6px;margin-bottom:6px;">
+                <input class="mock-input" placeholder="公司名称" style="font-size:9px;padding:3px 6px;width:100%;margin-bottom:3px;">
+                <input class="mock-input" placeholder="职位" style="font-size:9px;padding:3px 6px;width:100%;">
+              </div>
+              <div style="font-size:10px;font-weight:600;opacity:0.5;padding:4px 0;display:flex;justify-content:space-between;">
+                <span>教育背景</span><span>▶</span>
+              </div>
+            </div>
+            <!-- Right: Wide Preview -->
+            <div style="flex:1;background:rgba(0,0,0,0.15);padding:16px;display:flex;justify-content:center;align-items:flex-start;">
+              <div style="background:#fff;color:#333;border-radius:2px;width:170px;padding:12px;font-size:8px;line-height:1.5;box-shadow:0 2px 8px rgba(0,0,0,0.3);">
+                <div style="font-weight:700;font-size:13px;color:#1a1a2e;">张三</div>
+                <div style="color:#666;font-size:7px;margin-bottom:8px;">前端工程师 | 138xxxx | email@test.com</div>
+                <div style="border-bottom:1.5px solid #1a1a2e;margin-bottom:4px;padding-bottom:2px;font-weight:600;font-size:9px;color:#1a1a2e;">工作经历</div>
+                <div style="font-weight:600;">ABC 科技有限公司</div>
+                <div style="color:#666;font-size:7px;">前端工程师 · 2022-至今</div>
+                <div style="color:#666;margin-top:2px;">负责公司核心产品前端架构设计与开发...</div>
+                <div style="border-bottom:1.5px solid #1a1a2e;margin:8px 0 4px;padding-bottom:2px;font-weight:600;font-size:9px;color:#1a1a2e;">教育背景</div>
+                <div style="font-weight:600;">XX 大学</div>
+                <div style="color:#666;font-size:7px;">计算机科学与技术 · 本科 · 2018-2022</div>
+                <div style="border-bottom:1.5px solid #1a1a2e;margin:8px 0 4px;padding-bottom:2px;font-weight:600;font-size:9px;color:#1a1a2e;">技能特长</div>
+                <div style="color:#666;">React / TypeScript / Node.js</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
