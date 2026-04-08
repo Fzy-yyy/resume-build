@@ -1,101 +1,68 @@
-import Image from "next/image";
+import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className="grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20 font-[family-name:var(--font-geist-sans)]">
-      <main className="flex flex-col gap-8 row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="https://nextjs.org/icons/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="list-inside list-decimal text-sm text-center sm:text-left font-[family-name:var(--font-geist-mono)]">
-          <li className="mb-2">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] px-1 py-0.5 rounded font-semibold">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li>Save and see your changes instantly.</li>
-        </ol>
+    <div className="min-h-screen flex flex-col">
+      <nav className="border-b px-6 py-3 flex items-center gap-2">
+        <span className="text-xl">📄</span>
+        <span className="font-bold text-lg">ResumeBuilder</span>
+      </nav>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+      <main className="flex-1 flex flex-col md:flex-row items-center justify-center gap-12 px-6 py-16 max-w-6xl mx-auto">
+        <div className="flex-1 space-y-6">
+          <h1 className="text-4xl font-bold tracking-tight">
+            专业简历
+            <br />
+            轻松搞定
+          </h1>
+          <p className="text-muted-foreground text-lg max-w-md">
+            免费在线简历制作工具。选择模板，填写内容，实时预览，一键导出 PDF。
+          </p>
+          <Link
+            href="/editor"
+            className="inline-flex h-11 px-8 items-center justify-center rounded-md bg-primary text-primary-foreground font-medium hover:bg-primary/90 transition-colors"
           >
-            <Image
-              className="dark:invert"
-              src="https://nextjs.org/icons/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:min-w-44"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+            立即开始
+          </Link>
+        </div>
+
+        <div className="flex-1 flex justify-center">
+          <div className="w-[280px] bg-white border shadow-lg rounded-sm p-8 text-sm leading-relaxed text-gray-800">
+            <div className="text-center mb-4">
+              <div className="text-xl font-bold">张三</div>
+              <div className="text-xs text-gray-500 mt-1">
+                前端工程师 | 138-0000-0000 | zhangsan@email.com
+              </div>
+            </div>
+            <div className="border-t-2 border-black pt-3 mb-3">
+              <div className="font-bold text-xs tracking-widest uppercase mb-2">工作经历</div>
+              <div className="flex justify-between text-xs">
+                <span className="font-semibold">ABC 科技有限公司</span>
+                <span className="text-gray-400">2022 - 至今</span>
+              </div>
+              <div className="text-xs text-gray-500">高级前端工程师</div>
+            </div>
+            <div className="border-t-2 border-black pt-3 mb-3">
+              <div className="font-bold text-xs tracking-widest uppercase mb-2">教育背景</div>
+              <div className="flex justify-between text-xs">
+                <span className="font-semibold">XX 大学</span>
+                <span className="text-gray-400">2018 - 2022</span>
+              </div>
+              <div className="text-xs text-gray-500">计算机科学与技术 · 本科</div>
+            </div>
+            <div className="border-t-2 border-black pt-3">
+              <div className="font-bold text-xs tracking-widest uppercase mb-2">技能特长</div>
+              <div className="flex flex-wrap gap-1">
+                {["React", "TypeScript", "Node.js", "Vue"].map((s) => (
+                  <span key={s} className="bg-gray-100 text-gray-600 text-[10px] px-2 py-0.5 rounded">
+                    {s}
+                  </span>
+                ))}
+              </div>
+            </div>
+          </div>
         </div>
       </main>
-      <footer className="row-start-3 flex gap-6 flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="https://nextjs.org/icons/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="https://nextjs.org/icons/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="https://nextjs.org/icons/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
     </div>
   );
 }
